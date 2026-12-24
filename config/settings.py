@@ -10,7 +10,7 @@ except ImportError:  # pragma: no cover
     load_dotenv = None
 
 # USD per 1M tokens (input, output), checked December 2026. Verify before relying on it.
-KNOWN_PRICES: dict[str, tuple[float, float]] = {"gpt-6-luna": (0.10, 0.50)}
+KNOWN_PRICES: dict[str, tuple[float, float]] = {}
 OPENAI_URL = "https://api.openai.com/v1"
 
 
@@ -32,9 +32,9 @@ def _number(name: str, default: float | None) -> float | None:
 class Settings:
     """Runtime configuration."""
 
-    llm_provider: str = "openai"
+    llm_provider: str = "gemini"
     llm_api_key: str = field(default="", repr=False)
-    llm_model: str = "gpt-6-luna"
+    llm_model: str = "gemini-3.5-flash-lite"
     llm_base_url: str = OPENAI_URL
     input_price_per_m: float | None = None
     output_price_per_m: float | None = None
@@ -56,11 +56,14 @@ class Settings:
         """Build settings from the process environment and an optional .env file."""
         if load_dotenv:
             load_dotenv()
-        model = os.getenv("LLM_MODEL", "").strip() or "gpt-6-luna"
-        base_url = (os.getenv("LLM_BASE_URL", "").strip() or OPENAI_URL).rstrip("/")
+        model = os.getenv("LLM_MODEL", "").strip() or "gemini-3.5-flash-lite"
+        base_url = (
+            os.getenv("LLM_BASE_URL", "").strip()
+            or "https://generativelanguage.googleapis.com/v1beta/openai"
+            ).rstrip("/")
         builtin = KNOWN_PRICES.get(model) if base_url == OPENAI_URL else None
         return cls(
-            llm_provider=os.getenv("LLM_PROVIDER", "").strip().lower() or "openai",
+            llm_provider=os.getenv("LLM_PROVIDER", "").strip().lower() or "gemini",
             llm_api_key=os.getenv("LLM_API_KEY", "").strip(),
             llm_model=model,
             llm_base_url=base_url,

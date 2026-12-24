@@ -74,7 +74,7 @@ cp .env.example .env
 |---|---|
 | `LLM_PROVIDER` | `openai`, `gemini`, `groq` or `openrouter` |
 | `LLM_API_KEY` | Key for that provider |
-| `LLM_MODEL` | Model ID (default `gpt-6-luna`) |
+| `LLM_MODEL` | Model ID (default `gemini-3.5-flash-lite`) |
 | `LLM_BASE_URL` | Provider's OpenAI-compatible address |
 | `LLM_INPUT_PRICE_PER_M`, `LLM_OUTPUT_PRICE_PER_M` | USD per million tokens |
 | `TAVILY_API_KEY` | Optional LinkedIn search |
@@ -173,7 +173,14 @@ Calculated in code: overview 0.20, products 0.15, audience 0.15 (each halved wit
 No fields or CSV columns were removed or renamed. Added: `team_members`, `legal_emails`, `privacy_emails`, `security_emails`, `value_sources`, `linkedin_evidence`; new CSV columns are at the end. Two behaviours changed: non-leaders are no longer in `leadership_team`, and legal, privacy and security addresses are no longer in `general_emails`.
 
 ## Tokens and cost
-Tokens come from the provider's response, including repeat requests after invalid JSON. If usage or prices are missing, the value is `null` / "unavailable". Failed calls that return no usage are not counted, so check the provider's billing page for the exact charge. The built-in `gpt-6-luna` price ($0.10 input, $0.50 output per million) was taken from third-party listings in December 2026; verify it. Tavily charges are not included.
+
+Token usage is collected from the LLM provider's API response, including repeat requests after invalid JSON responses.
+
+If token usage or pricing information is unavailable, the estimated cost is displayed as `null` or "unavailable".
+
+Failed API calls that return no usage information are not included in token totals. For accurate billing information, always check your LLM provider's official billing dashboard.
+
+Model pricing can change and is not assumed by the application. Configure `LLM_INPUT_PRICE_PER_M` and `LLM_OUTPUT_PRICE_PER_M` to enable cost estimation. Tavily API charges are not included.
 
 ## Troubleshooting
 | Message | Fix |

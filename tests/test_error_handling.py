@@ -40,7 +40,10 @@ def test_bad_json_is_asked_again_and_usage_counted():
 
 
 def _provider(handler):
-    return OpenAICompatibleProvider(Settings(llm_api_key="test"), httpx.MockTransport(handler))
+    return OpenAICompatibleProvider(
+        Settings(llm_provider="openai", llm_api_key="test"),
+        httpx.MockTransport(handler)
+    )
 
 
 def test_rate_limit_is_retried():
