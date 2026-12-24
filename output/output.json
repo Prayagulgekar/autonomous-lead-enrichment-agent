@@ -1,0 +1,716 @@
+[
+  {
+    "domain": "postman.com",
+    "company_name": "Postman",
+    "company_overview": "Postman is a collaboration platform and API platform for building and using APIs, simplifying each step of the API lifecycle and streamlining collaboration.",
+    "what_it_does": "Provides an API platform and tools for API development, testing, mocking, monitoring, discovery, and AI agent engineering.",
+    "products_services": [
+      "Postman CLI",
+      "API discovery",
+      "API testing",
+      "API mocking",
+      "API monitoring",
+      "CI integration",
+      "Performance testing",
+      "Context Graph",
+      "Passport",
+      "Postman Agent Stack"
+    ],
+    "target_audience": {
+      "ideal_customer_profile": "Developers, engineering teams, and enterprises building and managing APIs and AI agents.",
+      "target_customers": [],
+      "business_types": [
+        "enterprises",
+        "startups"
+      ],
+      "industries": [
+        "Fintech",
+        "Communications",
+        "Construction",
+        "Education",
+        "Financial Services",
+        "Healthcare",
+        "Insurance",
+        "Media & Entertainment",
+        "Nonprofit",
+        "Operations & Logistics",
+        "Retail, POS, & eCommerce",
+        "Software & Technology",
+        "Travel & Hospitality"
+      ],
+      "use_cases": [
+        "API testing",
+        "API development",
+        "API monitoring",
+        "API discovery",
+        "API mocking",
+        "Catch breaking API changes before release",
+        "Keep specs, code, and documentation in sync",
+        "Enforce API standards across teams",
+        "Give agents the context to work with your APIs",
+        "Help other teams find and reuse your APIs",
+        "API Distribution and Reuse",
+        "API Governance",
+        "API Security",
+        "CI/CD Integration",
+        "Developer Onboarding"
+      ],
+      "named_customers": [
+        "ICW Group",
+        "Rootly",
+        "Nubank",
+        "Cisco Meraki",
+        "PayPal",
+        "Crédit Mutuel Arkéa",
+        "Medibank",
+        "ZEISS",
+        "TRR",
+        "Moneris",
+        "Momento",
+        "Paddle",
+        "Autodesk",
+        "Cover Genius",
+        "NetDocuments",
+        "Flix",
+        "HubSpot",
+        "Youi",
+        "California State University",
+        "Siemens",
+        "Canopy",
+        "Sling TV",
+        "Amadeus",
+        "WhatsApp",
+        "Axis Bank",
+        "Visma",
+        "Western Governors University",
+        "OVO",
+        "X",
+        "Anima Denmark",
+        "The Trevor Project",
+        "SEI Novus",
+        "Extend",
+        "Reputation",
+        "Werner Enterprises",
+        "Built Technologies",
+        "Toast",
+        "Bounteous",
+        "Code for Baltimore",
+        "ChargeHub",
+        "Lightspeed",
+        "Cvent",
+        "Paylocity",
+        "Box",
+        "QuickBooks Online",
+        "BetterCloud"
+      ]
+    },
+    "contact_points": {
+      "general_emails": [
+        "info@postman.com",
+        "info-jp@postman.com"
+      ],
+      "sales_emails": [],
+      "support_emails": [
+        "help@postman.com"
+      ],
+      "partnership_emails": [],
+      "legal_emails": [],
+      "privacy_emails": [],
+      "security_emails": [],
+      "event_emails": [],
+      "phone_numbers": [
+        "+18886161665"
+      ],
+      "contact_page": "https://www.postman.com/company/contact-sales/",
+      "sources": [
+        "https://www.postman.com/company/about-postman/",
+        "https://www.postman.com/company/contact-sales/",
+        "https://www.postman.com/company/contact-us/"
+      ],
+      "value_sources": {
+        "info@postman.com": [
+          "https://www.postman.com/company/about-postman/",
+          "https://www.postman.com/company/contact-us/"
+        ],
+        "info-jp@postman.com": [
+          "https://www.postman.com/company/about-postman/",
+          "https://www.postman.com/company/contact-us/"
+        ],
+        "help@postman.com": [
+          "https://www.postman.com/company/contact-sales/"
+        ],
+        "+18886161665": [
+          "https://www.postman.com/company/contact-sales/"
+        ]
+      }
+    },
+    "leadership_team": [
+      {
+        "name": "Abhinav Asthana",
+        "job_title": "CEO and co-founder",
+        "role": "Founder",
+        "linkedin_url": null,
+        "linkedin_source": null,
+        "source_url": "https://www.postman.com/company/about-postman/",
+        "linkedin_evidence": null
+      },
+      {
+        "name": "Ankit Sobti",
+        "job_title": "co-founder",
+        "role": "Founder",
+        "linkedin_url": null,
+        "linkedin_source": null,
+        "source_url": "https://www.postman.com/company/about-postman/",
+        "linkedin_evidence": null
+      },
+      {
+        "name": "Abhijit Kane",
+        "job_title": "co-founder",
+        "role": "Founder",
+        "linkedin_url": null,
+        "linkedin_source": null,
+        "source_url": "https://www.postman.com/company/about-postman/",
+        "linkedin_evidence": null
+      }
+    ],
+    "team_members": [],
+    "sources": [
+      "https://www.postman.com/",
+      "https://www.postman.com/company/about-postman/",
+      "https://www.postman.com/company/contact-sales/",
+      "https://www.postman.com/product/",
+      "https://www.postman.com/postman-enterprise/",
+      "https://www.postman.com/pricing/",
+      "https://www.postman.com/company/contact-us/",
+      "https://www.postman.com/customer-stories/"
+    ],
+    "field_sources": {
+      "company_name": [
+        "https://www.postman.com/",
+        "https://www.postman.com/company/about-postman/",
+        "https://www.postman.com/company/contact-sales/",
+        "https://www.postman.com/product/",
+        "https://www.postman.com/postman-enterprise/",
+        "https://www.postman.com/pricing/",
+        "https://www.postman.com/company/contact-us/",
+        "https://www.postman.com/customer-stories/"
+      ],
+      "company_overview": [
+        "https://www.postman.com/",
+        "https://www.postman.com/company/about-postman/",
+        "https://www.postman.com/product/",
+        "https://www.postman.com/pricing/",
+        "https://www.postman.com/customer-stories/"
+      ],
+      "what_it_does": [
+        "https://www.postman.com/",
+        "https://www.postman.com/company/about-postman/",
+        "https://www.postman.com/product/",
+        "https://www.postman.com/pricing/",
+        "https://www.postman.com/customer-stories/"
+      ],
+      "products_services": [
+        "https://www.postman.com/",
+        "https://www.postman.com/product/",
+        "https://www.postman.com/postman-enterprise/",
+        "https://www.postman.com/pricing/",
+        "https://www.postman.com/customer-stories/",
+        "https://www.postman.com/company/about-postman/"
+      ],
+      "target_audience": [
+        "https://www.postman.com/postman-enterprise/",
+        "https://www.postman.com/pricing/",
+        "https://www.postman.com/customer-stories/",
+        "https://www.postman.com/",
+        "https://www.postman.com/product/"
+      ],
+      "business_types": [
+        "https://www.postman.com/postman-enterprise/",
+        "https://www.postman.com/pricing/",
+        "https://www.postman.com/customer-stories/"
+      ],
+      "industries": [
+        "https://www.postman.com/customer-stories/"
+      ],
+      "use_cases": [
+        "https://www.postman.com/",
+        "https://www.postman.com/product/",
+        "https://www.postman.com/pricing/",
+        "https://www.postman.com/customer-stories/",
+        "https://www.postman.com/postman-enterprise/"
+      ],
+      "ideal_customer_profile": [
+        "https://www.postman.com/",
+        "https://www.postman.com/product/",
+        "https://www.postman.com/postman-enterprise/",
+        "https://www.postman.com/pricing/",
+        "https://www.postman.com/customer-stories/"
+      ],
+      "named_customers": [
+        "https://www.postman.com/customer-stories/",
+        "https://www.postman.com/"
+      ],
+      "leadership_team": [
+        "https://www.postman.com/company/about-postman/"
+      ],
+      "contact_points": [
+        "https://www.postman.com/company/about-postman/",
+        "https://www.postman.com/company/contact-sales/",
+        "https://www.postman.com/company/contact-us/"
+      ],
+      "contact_page": [
+        "https://www.postman.com/company/contact-sales/"
+      ]
+    },
+    "data_confidence_score": 0.95,
+    "scraping_status": "success",
+    "pages_visited": 8,
+    "errors": [],
+    "usage": {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "calls": 3,
+      "input_tokens": 10733,
+      "output_tokens": 1818,
+      "total_tokens": 12551,
+      "estimated_cost_usd": null,
+      "note": "Cost unavailable: set LLM_INPUT_PRICE_PER_M and LLM_OUTPUT_PRICE_PER_M"
+    }
+  },
+  {
+    "domain": "supabase.com",
+    "company_name": "Supabase",
+    "company_overview": "Supabase is the Postgres development platform and community that builds the infrastructure for applications, providing a full Postgres database, Authentication, instant APIs, Realtime, Functions, Storage, and Vector embeddings.",
+    "what_it_does": "Provides a production-grade application development platform powered by Postgres, offering tools for database management, authentication, edge functions, file storage, real-time synchronization, and vector embeddings.",
+    "products_services": [
+      "Postgres Database",
+      "Authentication",
+      "Edge Functions",
+      "Storage",
+      "Realtime",
+      "Vector",
+      "Data APIs",
+      "CLI",
+      "Studio",
+      "Auth"
+    ],
+    "target_audience": {
+      "ideal_customer_profile": "Developers and companies ranging from new startups to large enterprises building web and mobile applications.",
+      "target_customers": [],
+      "business_types": [
+        "startups",
+        "agencies",
+        "enterprises"
+      ],
+      "industries": [
+        "space industry",
+        "government contractors"
+      ],
+      "use_cases": [
+        "building multiplayer experiences",
+        "storing and searching vector embeddings",
+        "managing application databases",
+        "adding user sign ups and logins",
+        "storing and serving large files",
+        "building mobile apps",
+        "scaling applications",
+        "migration",
+        "AI testing agents",
+        "authentication",
+        "database management",
+        "GenAI and RAG",
+        "building software for NASA",
+        "scaling to millions of users",
+        "building GDPR-compliant AI chatbots"
+      ],
+      "named_customers": [
+        "Lovable",
+        "Dreambase",
+        "Myndlab",
+        "BeTeam",
+        "MeDo",
+        "TZP Group",
+        "Assignar",
+        "BeeAPro",
+        "VideoGen",
+        "Polymet",
+        "Lingo.dev",
+        "QA.tech",
+        "delight.ai",
+        "Chatbase",
+        "Hyper",
+        "Brevo",
+        "eXp Realty",
+        "GovSignals",
+        "Koodos",
+        "Phoenix Energy",
+        "Rally",
+        "Soshi",
+        "Kayhan Space",
+        "Udio",
+        "Euka",
+        "Bree",
+        "Quilia",
+        "Deriv",
+        "asap.work",
+        "Meshy",
+        "Resend",
+        "Juniver",
+        "E2B",
+        "Humata",
+        "Maergo",
+        "Tinloof",
+        "Voypost",
+        "Shotgun",
+        "Next Door Lending",
+        "Good Tape",
+        "Quivr",
+        "Berri AI",
+        "Markprompt",
+        "Firecrawl",
+        "HappyTeams",
+        "Epsilon3",
+        "Mobbin",
+        "Replenysh",
+        "Xendit",
+        "GitHub",
+        "PwC",
+        "Mozilla",
+        "NASA",
+        "Pebblely",
+        "GitHub Next"
+      ]
+    },
+    "contact_points": {
+      "general_emails": [],
+      "sales_emails": [],
+      "support_emails": [],
+      "partnership_emails": [],
+      "legal_emails": [
+        "legal@supabase.com"
+      ],
+      "privacy_emails": [
+        "privacy@supabase.com"
+      ],
+      "security_emails": [
+        "abuse@supabase.com",
+        "security@supabase.com"
+      ],
+      "event_emails": [
+        "help-events@supabase.com"
+      ],
+      "phone_numbers": [],
+      "contact_page": "https://supabase.com/support",
+      "sources": [
+        "https://supabase.com/contact-us"
+      ],
+      "value_sources": {
+        "legal@supabase.com": [
+          "https://supabase.com/contact-us"
+        ],
+        "privacy@supabase.com": [
+          "https://supabase.com/contact-us"
+        ],
+        "abuse@supabase.com": [
+          "https://supabase.com/contact-us"
+        ],
+        "security@supabase.com": [
+          "https://supabase.com/contact-us"
+        ],
+        "help-events@supabase.com": [
+          "https://supabase.com/contact-us"
+        ]
+      }
+    },
+    "leadership_team": [
+      {
+        "name": "Tracy Lane",
+        "job_title": "General Counsel",
+        "role": "Leadership",
+        "linkedin_url": null,
+        "linkedin_source": null,
+        "source_url": "https://supabase.com/contact-us",
+        "linkedin_evidence": null
+      }
+    ],
+    "team_members": [],
+    "sources": [
+      "https://supabase.com/",
+      "https://supabase.com/support",
+      "https://supabase.com/company",
+      "https://supabase.com/features",
+      "https://supabase.com/customers",
+      "https://supabase.com/pricing",
+      "https://supabase.com/contact-us",
+      "https://supabase.com/solutions/enterprise"
+    ],
+    "field_sources": {
+      "company_name": [
+        "https://supabase.com/",
+        "https://supabase.com/support",
+        "https://supabase.com/company",
+        "https://supabase.com/features",
+        "https://supabase.com/customers",
+        "https://supabase.com/pricing",
+        "https://supabase.com/contact-us",
+        "https://supabase.com/solutions/enterprise"
+      ],
+      "company_overview": [
+        "https://supabase.com/",
+        "https://supabase.com/customers",
+        "https://supabase.com/solutions/enterprise"
+      ],
+      "what_it_does": [
+        "https://supabase.com/",
+        "https://supabase.com/customers"
+      ],
+      "products_services": [
+        "https://supabase.com/",
+        "https://supabase.com/features",
+        "https://supabase.com/customers",
+        "https://supabase.com/pricing",
+        "https://supabase.com/solutions/enterprise"
+      ],
+      "target_audience": [
+        "https://supabase.com/solutions/enterprise",
+        "https://supabase.com/customers",
+        "https://supabase.com/",
+        "https://supabase.com/pricing",
+        "https://supabase.com/company"
+      ],
+      "business_types": [
+        "https://supabase.com/solutions/enterprise"
+      ],
+      "industries": [
+        "https://supabase.com/customers"
+      ],
+      "use_cases": [
+        "https://supabase.com/",
+        "https://supabase.com/pricing",
+        "https://supabase.com/solutions/enterprise",
+        "https://supabase.com/customers"
+      ],
+      "ideal_customer_profile": [
+        "https://supabase.com/",
+        "https://supabase.com/company"
+      ],
+      "named_customers": [
+        "https://supabase.com/",
+        "https://supabase.com/customers",
+        "https://supabase.com/solutions/enterprise",
+        "https://supabase.com/support",
+        "https://supabase.com/company"
+      ],
+      "leadership_team": [
+        "https://supabase.com/contact-us"
+      ],
+      "contact_points": [
+        "https://supabase.com/contact-us"
+      ],
+      "contact_page": [
+        "https://supabase.com/support"
+      ]
+    },
+    "data_confidence_score": 0.61,
+    "scraping_status": "success",
+    "pages_visited": 8,
+    "errors": [],
+    "usage": {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "calls": 3,
+      "input_tokens": 10953,
+      "output_tokens": 1598,
+      "total_tokens": 12551,
+      "estimated_cost_usd": null,
+      "note": "Cost unavailable: set LLM_INPUT_PRICE_PER_M and LLM_OUTPUT_PRICE_PER_M"
+    }
+  },
+  {
+    "domain": "vapi.ai",
+    "company_name": "Vapi",
+    "company_overview": "Vapi provides a platform for developers to build, test, and deploy advanced voice AI agents.",
+    "what_it_does": "Enables developers to build, deploy, and improve conversational voice AI agents with orchestration, real-time monitoring, and enterprise-grade configurability.",
+    "products_services": [
+      "Voice AI agents",
+      "Agent Loop",
+      "Live call control",
+      "Multi-Agent Orchestration",
+      "Modular Platform",
+      "Model Fallbacks",
+      "API-First Architecture",
+      "Success Packages",
+      "Vapi Telephony",
+      "Vapi WebSockets"
+    ],
+    "target_audience": {
+      "ideal_customer_profile": "Developers and enterprises creating conversational voice AI applications.",
+      "target_customers": [],
+      "business_types": [],
+      "industries": [
+        "Automotive",
+        "Healthcare",
+        "autism care",
+        "logistics"
+      ],
+      "use_cases": [
+        "Lead Qualification",
+        "Customer support",
+        "Inbound Support",
+        "Outbound Reminders",
+        "Candidate Screening",
+        "Appointment Scheduling",
+        "Appointment booking",
+        "Medicare Lead Qualification",
+        "Sleep coaching",
+        "Freight Automation"
+      ],
+      "named_customers": [
+        "Ring",
+        "Kavak",
+        "Amazon Ring",
+        "Centria Autism",
+        "UnityAI",
+        "ServiceTitan",
+        "Spring Venture Group",
+        "Instawork",
+        "Rest",
+        "Ancile Services",
+        "Fleetworks"
+      ]
+    },
+    "contact_points": {
+      "general_emails": [],
+      "sales_emails": [],
+      "support_emails": [
+        "support@vapi.ai"
+      ],
+      "partnership_emails": [],
+      "legal_emails": [],
+      "privacy_emails": [],
+      "security_emails": [],
+      "event_emails": [],
+      "phone_numbers": [],
+      "contact_page": "https://docs.vapi.ai/support",
+      "sources": [
+        "https://docs.vapi.ai/support"
+      ],
+      "value_sources": {
+        "support@vapi.ai": [
+          "https://docs.vapi.ai/support"
+        ]
+      }
+    },
+    "leadership_team": [
+      {
+        "name": "Alejandro Maza",
+        "job_title": "Chief Product & AI Officer",
+        "role": "Executive",
+        "linkedin_url": null,
+        "linkedin_source": null,
+        "source_url": "https://vapi.ai/",
+        "linkedin_evidence": null
+      },
+      {
+        "name": "Jason Mitura",
+        "job_title": "VP of Software Development",
+        "role": "Leadership",
+        "linkedin_url": null,
+        "linkedin_source": null,
+        "source_url": "https://vapi.ai/",
+        "linkedin_evidence": null
+      }
+    ],
+    "team_members": [],
+    "sources": [
+      "https://vapi.ai/",
+      "https://docs.vapi.ai/support",
+      "https://vapi.ai/platform",
+      "https://vapi.ai/customers",
+      "https://vapi.ai/pricing",
+      "https://vapi.ai/sales",
+      "https://docs.vapi.ai/calls/call-features",
+      "https://docs.vapi.ai/calls/customer-join-timeout"
+    ],
+    "field_sources": {
+      "company_name": [
+        "https://vapi.ai/",
+        "https://docs.vapi.ai/support",
+        "https://vapi.ai/platform",
+        "https://vapi.ai/customers",
+        "https://vapi.ai/pricing",
+        "https://vapi.ai/sales",
+        "https://docs.vapi.ai/calls/call-features",
+        "https://docs.vapi.ai/calls/customer-join-timeout"
+      ],
+      "company_overview": [
+        "https://vapi.ai/",
+        "https://vapi.ai/pricing"
+      ],
+      "what_it_does": [
+        "https://vapi.ai/",
+        "https://vapi.ai/pricing"
+      ],
+      "products_services": [
+        "https://vapi.ai/",
+        "https://vapi.ai/platform",
+        "https://vapi.ai/customers",
+        "https://vapi.ai/pricing",
+        "https://vapi.ai/sales",
+        "https://docs.vapi.ai/calls/call-features",
+        "https://docs.vapi.ai/calls/customer-join-timeout",
+        "https://docs.vapi.ai/support"
+      ],
+      "target_audience": [
+        "https://vapi.ai/",
+        "https://vapi.ai/customers",
+        "https://docs.vapi.ai/calls/customer-join-timeout",
+        "https://vapi.ai/pricing"
+      ],
+      "industries": [
+        "https://vapi.ai/",
+        "https://vapi.ai/customers"
+      ],
+      "use_cases": [
+        "https://vapi.ai/",
+        "https://vapi.ai/customers",
+        "https://docs.vapi.ai/calls/customer-join-timeout",
+        "https://vapi.ai/pricing"
+      ],
+      "ideal_customer_profile": [
+        "https://vapi.ai/",
+        "https://vapi.ai/customers",
+        "https://vapi.ai/pricing"
+      ],
+      "named_customers": [
+        "https://vapi.ai/",
+        "https://vapi.ai/customers",
+        "https://vapi.ai/platform",
+        "https://docs.vapi.ai/calls/call-features"
+      ],
+      "leadership_team": [
+        "https://vapi.ai/"
+      ],
+      "contact_points": [
+        "https://docs.vapi.ai/support"
+      ],
+      "contact_page": [
+        "https://docs.vapi.ai/support"
+      ]
+    },
+    "data_confidence_score": 0.82,
+    "scraping_status": "success",
+    "pages_visited": 8,
+    "errors": [],
+    "usage": {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "calls": 2,
+      "input_tokens": 8506,
+      "output_tokens": 955,
+      "total_tokens": 9461,
+      "estimated_cost_usd": null,
+      "note": "Cost unavailable: set LLM_INPUT_PRICE_PER_M and LLM_OUTPUT_PRICE_PER_M"
+    }
+  }
+]
